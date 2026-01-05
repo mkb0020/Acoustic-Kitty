@@ -1,0 +1,19 @@
+{
+  "name": "acoustic-kitty",
+  "version": "1.0.0",
+  "description": "Acoustic Kitty – Sprite Sheet Builder, Recolorer, and Resizer for Game Devs",
+  "private": true,
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.6"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

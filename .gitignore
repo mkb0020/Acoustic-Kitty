@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/.cargo/
+
+# Build outputs
+dist/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

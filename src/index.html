@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACOUSTIC KITTY - SPRITE TOOLKIT</title>
+  <link rel="stylesheet" href="assets/css/KittyStyle.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="left-dropdown">
+          <img src="assets/images/Niels2.png" alt="Menu" class="home-icon">
+      </div>
+            <div class="logo">♡ mkb0020</div>  <!-- CENTER LOGO -->
+      <div class="help-dropdown"> <!-- RIGHT HELP DROPDOWN -->
+        <button class="help-icon" id="helpBtn" aria-label="Help Menu">
+          <div class="question-mark">?</div>
+        </button>
+        <div class="dropdown-menu" id="dropdownMenu">
+          <button id="openMainHelp">About</button>
+          <button id="openGuide">Detailed Guide</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+      
+<div id="helpModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h1 class="modal-title">ACOUSTIC KITTY - SPRITE TOOLKIT</h1>
+      <button class="modal-close" id="closeModal">X</button>
+    </div>
+    <div class="modal-body">
+      <h3>What is this?</h3>
+      <p>Acoustic Kitty is your ultimate sprite sheet sidekick! Build, recolor, and prep sprites for your game projects faster than a cat on a laser pointer. 🐾</p>
+      <p>It packs FIVE powerful tools to take your animations from “meh” to fully playable:</p>
+      
+      <h3>Five Tools in One:</h3>
+      <ul>
+        <li><strong>Tab 1 - Sprite Sheet Builder:</strong> Combine your frames into one clean, organized sprite sheet for all your animations.</li>
+        <li><strong>Tab 2 - Recolor Single Sheet:</strong> Swap colors on a single sprite sheet to make new characters, enemies, or skins instantly.</li>
+        <li><strong>Tab 3 - Batch Recolor:</strong> Recolor multiple sprite sheets at once—perfect for hero skins, NPCs, or enemy variations.</li>
+        <li><strong>Tab 4 - Batch Resize:</strong> Resize a bunch of frames to match widths for smooth, consistent animations.</li>
+        <li><strong>Tab 5 - Preview:</strong> Sprite sheet ready to go?  Watch it in action in the preview tab!</li>
+      </ul>
+      <button id="openGuideBtn" class="btn-quantum-pulse">VIEW INSTRUCTIONS MANUAL</button>
+      <h3>Need support?</h3>
+      <p>If you encounter any issues while using Acoustic Kitty, please visit mkb0020.vercel.app/support to report the issue and I will make the fix and release a new version ASAP.  And thank you in advance for letting me know!</p>
+    </div>
+  </div>
+</div>
+
+<div id="guideModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h1 class="modal-title">INSTRUCTIONS MANUAL</h1>
+      <button class="modal-close" id="closeGuide">X</button>
+    </div>
+    <div class="modal-body">
+      <h3>Tab 1: Sprite Sheet Builder</h3>
+      <p><strong>What it does:</strong> Packs your individual frames into a slick, ready-to-use sprite sheet for animations.</p>
+      <p><strong>How to use:</strong></p>
+      <ul>
+        <li>Upload all your PNG frames for an animation</li>
+        <li>Pick the number of columns for your sheet layout</li>
+        <li>Add padding between frames if needed</li>
+        <li>Click "BUILD"</li>
+        <li>Export your new beautiful sprite sheet!</li>
+      </ul>
+
+      <h3>Tab 2: Recolor Single Sheet</h3>
+      <p><strong>What it does:</strong> Swap colors on one sprite sheet to make new variants instantly. Change a hero’s hair, an enemy’s armor, or give your cat a rad orange fur.</p>
+      <p><strong>How to use:</strong></p>
+      <ul>
+        <li>Upload your sprite sheet</li>
+        <li>Pick your 5 "master colors" (the ones you want to swap)</li>
+        <li>Pick your 5 "new colors" (what to replace them with)</li>
+        <li>Click "Recolor Sheet" and snag your new sprite</li>
+      </ul>
+      <p><strong>Pro tip:</strong> Master colors need to match exactly—use a color picker to grab the pixel-perfect hex values.</p>
+
+      <h3>Tab 3: Batch Recolor</h3>
+      <p><strong>What it does:</strong> Recolor an entire set of sprite sheets at once. Perfect for character skins, enemy types, or NPC packs.</p>
+      <p><strong>How to use:</strong></p>
+      <ul>
+        <li>Upload all your sheets (walk, jump, attack, idle, etc.)</li>
+        <li>Set your master colors</li>
+        <li>Pick your new palette</li>
+        <li>Click "Batch Recolor All"</li>
+        <li>Export everything in one go</li>
+      </ul>
+      <p><strong>Pro tip:</strong> Keep master colors consistent across all sheets for flawless recoloring.</p>
+
+      <h3>Master Colors Explained</h3>
+      <p>These are the defaults for grayscale sprites:</p>
+      <ul>
+        <li>#FFFFFF - White</li>
+        <li>#7C7C7D - Medium Gray</li>
+        <li>#A7A7A8 - Light Gray</li>
+        <li>#B4B4B4 - Lighter Gray</li>
+        <li>#000000 - Black</li>
+      </ul>
+      <p>Start with a grayscale base sprite and you can recolor into endless variations—skins, enemies, props—you name it.</p>
+
+      <h3>Tab 4: Batch Resize</h3>
+      <p><strong>What it does:</strong> Resizes multiple images to the same width for smooth, consistent animations.</p>
+      <p><strong>How to use:</strong></p>
+      <ul>
+        <li>Upload your PNG/JPG/JPEG images</li>
+        <li>Enter the target width in pixels</li>
+        <li>Check the "Make all images the same height" box if you want all images to match height (adds transparent space)</li>
+        <li>Click "Batch Resize & Export All"</li>
+        <li>Export the full set automatically</li>
+      </ul>
+      <p><strong>Pro tip:</strong> Transparency is preserved, so your sprites stay clean. Uniform Height adds padding as needed for alignment.</p>
+
+        <h3>Tab 5: Preview</h3>
+        <p><strong>What it does:</strong> Animates your sprite sheet so you can test it out without having to leave Acoustic Kitty</p>
+        <p><strong>How to use:</strong></p>
+        <ul>
+          <li>Upload your sprite sheet</li>
+          <li>Enter the # of rows and columns</li>
+          <li>Enter the frame speed in miliseconds</li>
+          <li>Click "preview"</li>
+          <li>Watch your animation come to life</li>
+        </ul>
+
+      <div style="text-align:center; margin:30px 0;">
+        <button id="closeGuideBottom" class="btn-quantum-pulse">Close Guide</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+  <button class="floating-back-to-top" id="floatingBackToTop"> <img src="assets/images/top.png" alt="Scroll to top">
+</button>
+
+  <div id="stars"></div>
+
+  <!--<h2>SPRITE SHEET 5-IN-1 TOOLKIT</h2>-->
+
+  <div class="tab-container">
+    <button class="tab-btn active" data-tab="tab1">BUILD</button>
+    <button class="tab-btn" data-tab="tab2">COLOR (1)</button>
+    <button class="tab-btn" data-tab="tab3">COLOR (+1)</button>
+    <button class="tab-btn" data-tab="tab4">RESIZE</button>
+    <button class="tab-btn" data-tab="tab5">PREVIEW</button>
+
+  </div>
+
+  <div id="tab1" class="tab-content active">
+    <div class="wrap-single">
+      <div class="card">
+        <h3>SPRITE SHEET BUILDER</h3>
+        <h1>Combine multiple PNG's into a single sprite sheet</h1>
+
+        <label>Upload frames (PNG)</label>
+        <input id="files" type="file" accept="image/png" multiple />
+
+        <label>Columns</label>
+        <input id="cols" type="number" min="1" value="4"/>
+
+        <label>Padding (px)</label>
+        <input id="pad" type="number" min="0" value="0"/>
+
+        <!--<label>Output filename</label>
+        <input id="outname" type="text" value="sheet.png"/>-->
+
+        <div class="btn-row">
+          <button id="build">BUILD</button>
+          <button id="download">EXPORT</button>
+        </div>
+
+        <h1>(Frames are positioned in order uploaded. If sizes differ, first image size defines the frame-size for all images).</h1>
+
+        <canvas id="preview" width="512" height="256"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab2" class="tab-content">
+    <div class="wrap-single">
+      <div class="card">
+        <h3>RECOLOR A SINGLE SPRITE SHEET</h3>
+        <h1>Replace specific colors in ONE sprite sheet</h1>
+
+        <label>Upload sprite sheet</label>
+        <input id="recolor-input" type="file" accept="image/png" />
+
+        <!--<label>Output filename</label>
+        <input id="recolor-output" type="text" value="recolored.png"/>-->
+
+        <hr>
+
+        <label>Master Colors</label>
+        <h1>These are the exact HEX codes in your sprite sheet that <strong>will be replaced</strong></h1>
+        <div class="color-grid">
+          <div class="color-input-group">
+            <input type="color" id="recolor-master1" value="#ffffff">
+            <input type="text" id="recolor-master1-hex" value="#FFFFFF" placeholder="#FFFFFF">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-master2" value="#7c7c7d">
+            <input type="text" id="recolor-master2-hex" value="#7C7C7D" placeholder="#7C7C7D">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-master3" value="#a7a7a8">
+            <input type="text" id="recolor-master3-hex" value="#A7A7A8" placeholder="#A7A7A8">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-master4" value="#b4b4b4">
+            <input type="text" id="recolor-master4-hex" value="#B4B4B4" placeholder="#B4B4B4">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-master5" value="#000000">
+            <input type="text" id="recolor-master5-hex" value="#000000" placeholder="#000000">
+          </div>
+        </div>
+
+        <hr>
+
+        <label>New Palette Colors</label>
+        <h1>What you want to change the master colors <strong>to</strong></h1>
+        <div class="color-grid">
+          <div class="color-input-group">
+            <input type="color" id="recolor-new1" value="#ffffff">
+            <input type="text" id="recolor-new1-hex" value="#FFFFFF" placeholder="#FFFFFF">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-new2" value="#7c7c7d">
+            <input type="text" id="recolor-new2-hex" value="#7C7C7D" placeholder="#7C7C7D">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-new3" value="#a7a7a8">
+            <input type="text" id="recolor-new3-hex" value="#A7A7A8" placeholder="#A7A7A8">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-new4" value="#b4b4b4">
+            <input type="text" id="recolor-new4-hex" value="#B4B4B4" placeholder="#B4B4B4">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="recolor-new5" value="#000000">
+            <input type="text" id="recolor-new5-hex" value="#000000" placeholder="#000000">
+          </div>
+        </div>
+
+        <button id="recolor-single">RECOLOR & EXPORT</button>
+
+        <canvas id="recolor-preview" width="512" height="256"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab3" class="tab-content">
+    <div class="wrap-single">
+      <div class="card">
+        <h3>BATCH RECOLOR</h3>
+        <h1>Recolor ALL your sprite sheets at once with the same palette</h1>
+
+        <label>Upload multiple sprite sheets (walk, jump, attack, etc.)</label>
+        <input id="batch-files" type="file" accept="image/png" multiple />
+
+        <hr>
+
+        <label>Master Colors (colors to REPLACE)</label>
+        <div class="color-grid">
+          <div class="color-input-group">
+            <input type="color" id="batch-master1" value="#ffffff">
+            <input type="text" id="batch-master1-hex" value="#FFFFFF">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-master2" value="#7c7c7d">
+            <input type="text" id="batch-master2-hex" value="#7C7C7D">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-master3" value="#a7a7a8">
+            <input type="text" id="batch-master3-hex" value="#A7A7A8">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-master4" value="#b4b4b4">
+            <input type="text" id="batch-master4-hex" value="#B4B4B4">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-master5" value="#000000">
+            <input type="text" id="batch-master5-hex" value="#000000">
+          </div>
+        </div>
+
+        <hr>
+
+        <label>New Palette Colors</label>
+        <div class="color-grid">
+          <div class="color-input-group">
+            <input type="color" id="batch-new1" value="#ffffff">
+            <input type="text" id="batch-new1-hex" value="#FFFFFF">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-new2" value="#7c7c7d">
+            <input type="text" id="batch-new2-hex" value="#7C7C7D">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-new3" value="#a7a7a8">
+            <input type="text" id="batch-new3-hex" value="#A7A7A8">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-new4" value="#b4b4b4">
+            <input type="text" id="batch-new4-hex" value="#B4B4B4">
+          </div>
+          <div class="color-input-group">
+            <input type="color" id="batch-new5" value="#000000">
+            <input type="text" id="batch-new5-hex" value="#000000">
+          </div>
+        </div>
+
+        <button id="batch-recolor">BATCH RECOLOR & EXPORT</button>
+
+        <div id="batch-status"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab4" class="tab-content">
+    <div class="wrap-single">
+      <div class="card">
+        <h3>BATCH RESIZE IMAGES</h3>
+        <h1>Resize multiple images to the same width for consistent sprite sheets</h1>
+
+        <label>Upload multiple images (PNG, JPG, JPEG)</label>
+        <input id="resize-files" type="file" accept="image/png,image/jpeg,image/jpg" multiple />
+
+        <label>Target Width (pixels)</label>
+        <input id="resize-width" type="number" min="1" value="256" placeholder="Enter width in pixels"/>
+
+        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; margin-top: 16px;">
+          <input type="checkbox" id="resize-uniform" style="width: auto; margin: 0;">
+          <span>Make all images same height (adds transparent space to top)</span>
+        </label>
+
+        <h1 style="margin-top: 10px;">Images will be scaled proportionally to the target width while preserving transparency. If this box is checked, transparent pixels will be added to the top of shorter images to match the tallest one. All images will be downloaded as a zip file named "AcousticKitty.zip" with files numbered 00.png, 01.png, 02.png, etc.</h1>
+
+        <button id="resize-batch">BATCH RESIZE & EXPORT ALL</button>
+
+        <div id="resize-status"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab5" class="tab-content">
+    <div class="wrap-single">
+      <div class="card">
+        <h3>PREVIEW</h3>
+          <h1>Upload sprite sheet to see your animation in action!</h1>
+          <input type="file" id="gif-sprite-input" accept="image/png">
+          <label>Rows</label>
+          <input type="number" id="gif-rows" value="4" min="1">
+          <label>Columns</label>
+          <input type="number" id="gif-cols" value="4" min="1">
+          <label>Frame Speed (ms)</label>
+          <input type="number" id="gif-speed" value="100" min="10">
+          <button id="gif-preview">▶ PREVIEW</button>
+       
+
+          <canvas id="gif-canvas" width="512" height="256"></canvas>
+          
+      
+      </div>
+    </div>
+  </div>
+
+
+<footer class="app-footer">
+  <p>
+    Acoustic Kitty v1.0 | © 2026 MK Barriault
+  </p>
+</footer>
+
+  <div id="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+    <a href="javascript:void(0);" class="button-container" aria-label="Scroll to top">
+      <img src="assets/images/top.png" alt="Scroll to top">
+    </a>
+  </div>
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="js/KittyCore.js"></script>
+  <script src="js/AcousticKitty.js"></script>
+
+  <script>
+        const button = document.getElementById('kofi-float');
+        button.addEventListener('mouseenter', () => {
+            document.querySelectorAll('.heart').forEach(h => {
+                h.style.animation = 'none';
+                h.offsetHeight; 
+                h.style.animation = null;
+            });
+        });
+    </script>
+
+  <script>
+        const starsDiv = document.getElementById('stars');
+        for (let i = 0; i < 200; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.width = star.style.height = Math.random() * 2 + 'px';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 4 + 's';
+            starsDiv.appendChild(star);
+        }
+  </script>
+
+
+
+
+</body>
+</html>
